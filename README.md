@@ -14,8 +14,15 @@
 - <img width="1267" height="800" alt="8547c163a5bd1be0346ec0a1abc392e8" src="https://github.com/user-attachments/assets/3138c0fd-13a4-4020-b858-9bc5475f71c7" />
 
 - 第二步：付款后页面自动发卡密，点按钮进充值页。
+- <img width="2559" height="1599" alt="aaa1f3ac71df596b3010dd1b66455469" src="https://github.com/user-attachments/assets/f1037c31-ae37-413f-a85c-29a487453e47" />
+
 - 第三步：在充值页按提示操作，提交就行，全程不要账号密码。
+- <img width="1280" height="800" alt="01ebdc5cea06a7c3a08fcf2f3730a6c8" src="https://github.com/user-attachments/assets/d7b9d4eb-e920-4ee5-9c31-8880b86c15d0" />
+
 - 第四步：平均 2 分钟到账，刷新 ChatGPT 就能看到 Plus。
+- <img width="2559" height="1599" alt="fe7a29a42e984611b023dddf0bcaed78" src="https://github.com/user-attachments/assets/1f9bd806-2a18-4ca2-b786-49816334477f" />
+<img width="2559" height="1599" alt="3d7695b3a47c5453f3c95a1e6ea83857" src="https://github.com/user-attachments/assets/60201625-6d17-4806-a68f-98e1b258f9d0" />
+
 
 ## 省心的地方
 
