@@ -55,6 +55,6 @@
 
 ## 总结
 
-ChatGPT Plus 的下单页在这，需要的可以直接打开：https://kw.yaoyao.chat/r/FZYH4 （这是我的推荐链接）
+ChatGPT Plus 的下单页在这，需要的可以直接打开：https://kw.yaoyao.chat/r/W2VEJ （这是我的推荐链接）
 
 > 个人开通记录，2026 年 12 月整理；价格、步骤以下单页为准。
