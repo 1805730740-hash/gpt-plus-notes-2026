@@ -11,6 +11,8 @@
 ## ChatGPT Plus 国内开通步骤
 
 - 第一步：打开商城找到 ChatGPT Plus，选好月份，付款。
+- <img width="1267" height="800" alt="8547c163a5bd1be0346ec0a1abc392e8" src="https://github.com/user-attachments/assets/3138c0fd-13a4-4020-b858-9bc5475f71c7" />
+
 - 第二步：付款后页面自动发卡密，点按钮进充值页。
 - 第三步：在充值页按提示操作，提交就行，全程不要账号密码。
 - 第四步：平均 2 分钟到账，刷新 ChatGPT 就能看到 Plus。
